@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>개인정보처리방침 - 화면위퀵볼륨</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
+    line-height: 1.7;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    color: #222;
+    background: #fff;
+  }
+  h1 {
+    font-size: 24px;
+    border-bottom: 2px solid #333;
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+  }
+  h2 {
+    font-size: 18px;
+    margin-top: 36px;
+    color: #111;
+  }
+  p, li {
+    font-size: 15px;
+    color: #333;
+  }
+  ul {
+    padding-left: 20px;
+  }
+  .meta {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 32px;
+  }
+  .contact-box {
+    background: #f5f5f5;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-top: 12px;
+  }
+  .lang-switch {
+    text-align: right;
+    margin-bottom: 20px;
+  }
+  .lang-switch a {
+    font-size: 13px;
+    color: #1a73e8;
+    text-decoration: none;
+    margin-left: 12px;
+    cursor: pointer;
+  }
+  .lang-switch a:hover {
+    text-decoration: underline;
+  }
+  #en-section {
+    display: none;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 14px;
+  }
+  th, td {
+    border: 1px solid #ddd;
+    padding: 10px 12px;
+    text-align: left;
+  }
+  th {
+    background: #f5f5f5;
+  }
+</style>
+</head>
+<body>
+
+<div class="lang-switch">
+  <a onclick="showLang('ko')">한국어</a>|<a onclick="showLang('en')">English</a>
+</div>
+
+<div id="ko-section">
+<h1>개인정보처리방침</h1>
+<p class="meta">앱 이름: 화면위퀵볼륨 (Floating Volume)&nbsp;&nbsp;|&nbsp;&nbsp;최종 수정일: 2026년 7월 9일</p>
+
+<p>
+"화면위퀵볼륨"(영문명: Floating Volume, 이하 "본 앱")은 이용자의 개인정보를 중요하게 생각하며,
+관련 법령 및 Google Play 개발자 정책을 준수합니다.
+본 개인정보처리방침은 본 앱이 어떤 정보를 수집하고, 어떻게 이용하며,
+이용자가 어떤 권리를 갖는지 안내합니다.
+</p>
+
+<h2>1. 수집하는 정보</h2>
+<p>본 앱 자체는 이용자의 이름, 전화번호, 이메일 주소 등 개인 식별 정보를 
+직접 수집하지 않습니다. 다만, 본 앱은 광고 서비스를 위해 Google AdMob SDK를 
+사용하며, 이 과정에서 아래와 같은 정보가 자동으로 수집될 수 있습니다.</p>
+
+<table>
+  <tr><th>수집 항목</th><th>수집 목적</th><th>수집 주체</th></tr>
+  <tr><td>광고 식별자 (Advertising ID)</td><td>맞춤 광고 제공 및 광고 성과 측정</td><td>Google AdMob</td></tr>
+  <tr><td>기기 정보 (모델명, OS 버전 등)</td><td>광고 최적화 및 오류 진단</td><td>Google AdMob</td></tr>
+  <tr><td>대략적인 위치 정보 (IP 기반)</td><td>지역 기반 광고 제공</td><td>Google AdMob</td></tr>
+</table>
+
+<p>위 정보는 Google의 개인정보처리방침에 따라 처리되며, 자세한 내용은 아래 링크에서 확인하실 수 있습니다.</p>
+<p><a href="https://policies.google.com/technologies/ads" target="_blank">Google 광고 관련 개인정보처리방침 보기</a></p>
+
+<h2>2. 로컬 저장 정보</h2>
+<p>본 앱은 사용자가 설정한 볼륨 값, 버튼 크기, 위치 등의 설정을 
+이용자의 기기 내부(SharedPreferences)에만 저장합니다. 이 정보는 
+외부 서버로 전송되지 않으며, 앱을 삭제하면 함께 삭제됩니다.</p>
+
+<h2>3. 권한 사용 안내</h2>
+<ul>
+  <li><strong>다른 앱 위에 표시 (오버레이 권한)</strong>: 화면 위에 떠 있는 
+  볼륨 조절 버튼을 표시하기 위해 필요합니다. 이 권한은 광고 표시나 
+  정보 수집 목적으로 사용되지 않습니다.</li>
+  <li><strong>포그라운드 서비스</strong>: 앱이 백그라운드에서도 
+  플로팅 버튼 기능을 유지하기 위해 사용됩니다.</li>
+</ul>
+
+<h2>4. 제3자 제공</h2>
+<p>본 앱은 이용자의 개인정보를 광고 서비스 제공(Google AdMob) 목적 외에는 
+제3자에게 제공하지 않습니다.</p>
+
+<h2>5. 아동의 개인정보 보호</h2>
+<p>본 앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동으로부터 
+고의로 개인정보를 수집하지 않습니다.</p>
+
+<h2>6. 이용자의 권리</h2>
+<p>이용자는 기기 설정에서 언제든지 광고 식별자를 재설정하거나 
+맞춤 광고 수신을 거부할 수 있습니다 (설정 &gt; 개인정보 보호 &gt; 광고).</p>
+
+<h2>7. 개인정보처리방침 변경</h2>
+<p>본 방침은 법령이나 서비스 변경에 따라 수정될 수 있으며, 
+변경 시 본 페이지를 통해 공지합니다.</p>
+
+<h2>8. 문의처</h2>
+<div class="contact-box">
+  <p>개인정보 처리와 관련한 문의사항은 아래 이메일로 연락 주시기 바랍니다.</p>
+  <p><strong>이메일:</strong> beerup64@gmail.com</p>
+</div>
+</div>
+<!-- /ko-section -->
+
+<div id="en-section">
+<h1>Privacy Policy</h1>
+<p class="meta">App Name: 화면위퀵볼륨 (Floating Volume)&nbsp;&nbsp;|&nbsp;&nbsp;Last Updated: July 9, 2026</p>
+
+<p>
+"Floating Volume" (Korean name: 화면위퀵볼륨, "the App") values your privacy.
+This Privacy Policy explains what information the App collects, how it is used,
+and what rights you have as a user.
+</p>
+
+<h2>1. Information We Collect</h2>
+<p>The App itself does not directly collect personally identifiable information
+such as your name, phone number, or email address. However, the App uses the
+Google AdMob SDK to display advertisements, and the following information may
+be automatically collected in that process.</p>
+
+<table>
+  <tr><th>Data Collected</th><th>Purpose</th><th>Collected By</th></tr>
+  <tr><td>Advertising ID</td><td>Personalized ads and ad performance measurement</td><td>Google AdMob</td></tr>
+  <tr><td>Device information (model, OS version, etc.)</td><td>Ad optimization and error diagnosis</td><td>Google AdMob</td></tr>
+  <tr><td>Approximate location (IP-based)</td><td>Region-based ad delivery</td><td>Google AdMob</td></tr>
+</table>
+
+<p>This data is processed in accordance with Google's own privacy policy. For details, see the link below.</p>
+<p><a href="https://policies.google.com/technologies/ads" target="_blank">Google's Privacy Policy for Advertising</a></p>
+
+<h2>2. Locally Stored Information</h2>
+<p>The App stores your settings — such as volume levels, button size, and
+position — only on your device (via SharedPreferences). This data is never
+transmitted to any external server and is deleted automatically when you
+uninstall the App.</p>
+
+<h2>3. Permissions</h2>
+<ul>
+  <li><strong>Display over other apps (overlay permission):</strong> Required
+  to show the floating volume control button on your screen. This permission
+  is not used for displaying ads or collecting information.</li>
+  <li><strong>Foreground service:</strong> Used to keep the floating button
+  active while the App runs in the background.</li>
+</ul>
+
+<h2>4. Third-Party Sharing</h2>
+<p>The App does not share your personal information with third parties except
+as necessary to provide advertising services through Google AdMob.</p>
+
+<h2>5. Children's Privacy</h2>
+<p>The App is not directed at children under the age of 14, and we do not
+knowingly collect personal information from children.</p>
+
+<h2>6. Your Rights</h2>
+<p>You may reset your advertising ID or opt out of personalized ads at any
+time through your device settings (Settings &gt; Privacy &gt; Ads).</p>
+
+<h2>7. Changes to This Policy</h2>
+<p>This Privacy Policy may be updated to reflect changes in law or in the
+App's services. Any changes will be posted on this page.</p>
+
+<h2>8. Contact Us</h2>
+<div class="contact-box">
+  <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+  <p><strong>Email:</strong> beerup64@gmail.com</p>
+</div>
+</div>
+<!-- /en-section -->
+
+<script>
+  function showLang(lang) {
+    document.getElementById('ko-section').style.display = (lang === 'ko') ? 'block' : 'none';
+    document.getElementById('en-section').style.display = (lang === 'en') ? 'block' : 'none';
+  }
+</script>
+
+</body>
+</html>
